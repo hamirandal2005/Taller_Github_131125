@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="Styles.css" rel="Stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <h2>
+            Formulario de contacto
+        </h2>
+        <!--Un es una forma de etiquetar individualmente un elemento de "input", cuando apretamos en el label, nos hace inmediatamente focus en el input, también mejora la usabilidad para la gente que usa tecnologías de accesibilidad-->
+        <div class="form_input">
+            <!--Con el atributo "for" y la relación "id" del "input" podemos hacer que al clickear en el label haga focus en la casilla correspondiente-->
+            <label for="Nombre">Nombre Completo</label>
+            <input type="text" placeholder="Camila Ventura" id="Nombre">
+        </div>
+        <div class="form_input">
+            <!--De esta manera nos ahorramos el "for" y el "id", encerrando a lo que queremos darle focus entre los "label"-->
+            <label>Email
+                <input type="email" placeholder="Email" id="email">
+            </label>
+        </div>
+        <div class="form_input">
+            <!--Textarea puede funcionar como "input" solo que a este se le pueden dar diferentes usos al ser más grande-->
+            <!--Con el atributo "readonly" el textarea se convierte a solo lectura, no se puede escribir en el. Si cambiamos este "readonly" por "disabled" en el campo con se podrá hacer focus y el dato que contenga no podrá ser enviado (hablando de un formulario)-->
+            <!--Los atributos que no necesitan valores se llama "atributos booleanos"-->
+            <!--Con el atributo "rows" definimos la cantidad de líneas máximas que puede ingresar la persona-->
+            <label for="mensaje">Mensaje</label>
+            <textarea rows="10" readonly name="" id="mensaje" placeholder="Deja un mensaje">Henry Miranda
+            </textarea>
+        </div>
+
+        <div class="form_input">
+            <label>Acepto los terminos y condiciones
+                <input class="checkbox" type="checkbox">
+            </label>
+        </div>
+    </form>
+</body>
+</html>

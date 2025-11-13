@@ -1,0 +1,68 @@
+body{
+    font-family: sans-serif;
+    background-color: rgb(29, 30, 30);
+    margin: 0;
+    color: rgb(241, 239, 239);
+}
+
+h2{
+    text-align: center;
+    margin: 0;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-size: 22px;
+    padding: 10px;
+}
+
+form{
+    background-color:transparent;
+    padding: 20px 0;
+    max-width: 500px; /*Indicamos la máxima cantidad que este apartado se puede estirar*/
+    margin: auto; /*No importa cuanto se estire, siempre estará en el centro*/
+    box-shadow: 0px 0px 55px rgb(131, 129, 129);
+    margin-top: 50px;
+}
+
+.form_input{
+    padding: 10px 20px;
+}
+
+/*Separando con una ',' podemos hacer que dos elementos tengan las mismas propiedades como en el siguiente ejemplo:*/
+input, textarea{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 12px;
+    border: none;
+    box-shadow: 0 0 15px rgb(25, 25, 25);
+    border-left: 2px solid rgb(57, 57, 57);
+    background-color: transparent;
+    border: radius 4px;
+    color: white;
+    
+}
+
+textarea{
+    text-align: left;
+    min-width: 100%;
+    /*En este caso, nuestro textarea es modificable (el tamaño), esto lo podemos controlar con la propiedad "resize"
+    Este tiene varios valores:
+    both: Para que se pueda modificar en horizontal y vertical.
+    vertical: Solo se puede modificar el tamaño en vertical
+    none: No se podrá modificar el tamaño de ninguna forma*/
+    resize: none;
+    min-height: 100px;
+    /*Hay que darle una tipografía, sino esta trae una por defecto*/
+    font-family: sans-serif;
+}
+
+/*Los "label" son elementos de línea por lo que no se les puede dar ni "margin" ni "padding"*/
+label{
+    font-size: 0.88em;
+    line-height: 2;
+}
+
+.checkbox{
+    width: auto;
+    height: 10px;
+}
